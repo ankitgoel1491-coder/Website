@@ -1,0 +1,308 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ankiit Goel | AI & Data Privacy Consultant</title>
+    <style>
+        /* BASE STYLES */
+        :root {
+            --primary: #1e3a8a; /* Deep Navy Blue */
+            --bg-light: #f8fafc; /* Slate Grey Light */
+            --text-dark: #1e293b;
+            --text-muted: #475569;
+            --accent: #3b82f6;
+            --white: #ffffff;
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+
+        body {
+            background-color: var(--bg-light);
+            color: var(--text-dark);
+            line-height: 1.6;
+        }
+
+        .container {
+            max-width: 1100px;
+            margin: 0 auto;
+            padding: 0 20px;
+        }
+
+        /* HERO SECTION */
+        header {
+            background: linear-gradient(135deg, var(--primary) 0%, #172554 100%);
+            color: var(--white);
+            padding: 100px 0;
+            text-align: center;
+        }
+
+        .hero-title {
+            font-size: 3rem;
+            margin-bottom: 10px;
+            letter-spacing: -1px;
+        }
+
+        .hero-tagline {
+            font-size: 1.25rem;
+            font-weight: 300;
+            margin-bottom: 30px;
+            opacity: 0.9;
+        }
+
+        .cta-buttons {
+            display: flex;
+            justify-content: center;
+            gap: 15px;
+        }
+
+        .btn {
+            padding: 12px 25px;
+            text-decoration: none;
+            border-radius: 5px;
+            font-weight: 600;
+            transition: 0.3s;
+        }
+
+        .btn-primary {
+            background-color: var(--white);
+            color: var(--primary);
+        }
+
+        .btn-outline {
+            border: 2px solid var(--white);
+            color: var(--white);
+        }
+
+        .btn:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 4px 12px rgba(0,0,0,0.2);
+        }
+
+        /* ABOUT SECTION */
+        .section {
+            padding: 80px 0;
+        }
+
+        .section-title {
+            font-size: 2rem;
+            color: var(--primary);
+            margin-bottom: 40px;
+            text-align: center;
+            position: relative;
+        }
+
+        .section-title::after {
+            content: '';
+            display: block;
+            width: 50px;
+            height: 3px;
+            background: var(--accent);
+            margin: 10px auto;
+        }
+
+        .about-content {
+            display: grid;
+            grid-template-columns: 1fr;
+            gap: 30px;
+            max-width: 800px;
+            margin: 0 auto;
+            text-align: center;
+        }
+
+        /* CAREER JOURNEY (TIMELINE) */
+        .timeline {
+            position: relative;
+            max-width: 800px;
+            margin: 0 auto;
+            padding-left: 30px;
+        }
+
+        .timeline::before {
+            content: '';
+            position: absolute;
+            left: 0;
+            top: 0;
+            width: 4px;
+            height: 100%;
+            background: var(--primary);
+        }
+
+        .timeline-item {
+            margin-bottom: 40px;
+            position: relative;
+        }
+
+        .timeline-item::before {
+            content: '';
+            position: absolute;
+            left: -38px;
+            top: 5px;
+            width: 12px;
+            height: 12px;
+            border-radius: 50%;
+            background: var(--white);
+            border: 3px solid var(--primary);
+        }
+
+        .timeline-date {
+            font-weight: bold;
+            color: var(--primary);
+            display: block;
+            margin-bottom: 5px;
+        }
+
+        /* PROJECTS & IMPACT (CARDS) */
+        .grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 20px;
+        }
+
+        .card {
+            background: var(--white);
+            padding: 30px;
+            border-radius: 8px;
+            box-shadow: 0 4px 6px rgba(0,0,0,0.05);
+            border-top: 4px solid var(--primary);
+        }
+
+        .card h3 {
+            margin-bottom: 15px;
+            color: var(--primary);
+        }
+
+        /* LEADERSHIP SECTION */
+        .leadership-box {
+            background: #e2e8f0;
+            padding: 40px;
+            border-radius: 12px;
+            text-align: center;
+        }
+
+        /* FOOTER / CONTACT */
+        footer {
+            background: var(--primary);
+            color: var(--white);
+            padding: 60px 0;
+            text-align: center;
+        }
+
+        .contact-links {
+            margin-top: 20px;
+        }
+
+        .contact-links a {
+            color: var(--white);
+            margin: 0 15px;
+            text-decoration: none;
+            font-weight: bold;
+            border-bottom: 1px solid transparent;
+        }
+
+        .contact-links a:hover {
+            border-bottom: 1px solid var(--white);
+        }
+
+        /* RESPONSIVE */
+        @media (max-width: 768px) {
+            .hero-title { font-size: 2.2rem; }
+            .cta-buttons { flex-direction: column; align-items: center; }
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <div class="container">
+            <h1 class="hero-title">Ankiit Goel</h1>
+            <p class="hero-tagline">Chartered Accountant | AI & Data Privacy Consultant | Visionary Leader</p>
+            <div class="cta-buttons">
+                <a href="#contact" class="btn btn-primary">Work with Me</a>
+                <a href="#journey" class="btn btn-outline">My Journey</a>
+            </div>
+        </div>
+    </header>
+
+    <section class="section" id="about">
+        <div class="container">
+            <h2 class="section-title">Bridging Finance & Technology</h2>
+            <div class="about-content">
+                <p>Finance teams don't need more software; they need the synergy of numbers and technology. I am a Chartered Accountant with over 8 years of experience across Automotive and FMCG finance operations.</p>
+                <p>Today, I help organizations navigate the complex landscape of AI-driven transformation and the <strong>Digital Personal Data Protection Act (DPDPA) 2023</strong>. I specialize in turning compliance into a competitive advantage.</p>
+            </div>
+        </div>
+    </section>
+
+    <section class="section" id="journey" style="background-color: #f1f5f9;">
+        <div class="container">
+            <h2 class="section-title">Professional Journey</h2>
+            <div class="timeline">
+                <div class="timeline-item">
+                    <span class="timeline-date">Present</span>
+                    <h3>AI & Data Privacy Consultant</h3>
+                    <p>Advising C-suite executives on AI adoption and DPDPA compliance frameworks. Redesigning workflows in SAP, Power BI, and Excel.</p>
+                </div>
+                <div class="timeline-item">
+                    <span class="timeline-date">8+ Years Experience</span>
+                    <h3>Finance Operations Expert</h3>
+                    <p>Deep expertise in Automotive and FMCG sectors, managing AR, RTR, GL, and revenue assurance workflows.</p>
+                </div>
+                <div class="timeline-item">
+                    <span class="timeline-date">Certified Excellence</span>
+                    <h3>Chartered Accountant (ICAI)</h3>
+                    <p>Leveraging specialized certifications in AI for CAs (Level 1 & 2) and Prompt Engineering (Dubai).</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="section">
+        <div class="container">
+            <h2 class="section-title">Top Achievements</h2>
+            <div class="grid">
+                <div class="card">
+                    <h3>Diamond Award Winner</h3>
+                    <p>Recognized with the prestigious Diamond Award from <strong>Haldiram</strong> for exceptional operational impact and excellence.</p>
+                </div>
+                <div class="card">
+                    <h3>Strategic AI Trainer</h3>
+                    <p>Delivered high-impact corporate training for finance leadership on practical AI adoption and prompt engineering.</p>
+                </div>
+                <div class="card">
+                    <h3>Data Privacy Architect</h3>
+                    <p>Pioneering DPDPA 2023 compliance advisory, helping Indian businesses build robust data consent frameworks.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="section" style="background-color: #f8fafc;">
+        <div class="container">
+            <h2 class="section-title">Leadership & DNA</h2>
+            <div class="leadership-box">
+                <p>My leadership style is driven by <strong>First Principles Thinking</strong>—challenging the status quo to build more efficient, radical solutions for the future. I believe in extreme ownership and visionary execution.</p>
+                <p style="margin-top: 20px; font-style: italic;">"When something is important enough, you do it even if the odds are not in your favor."</p>
+            </div>
+        </div>
+    </section>
+
+    <footer id="contact">
+        <div class="container">
+            <h2>Let's Build the Future Together</h2>
+            <p>Available for consulting, speaking engagements, and corporate training.</p>
+            <div class="contact-links">
+                <a href="mailto:ankiit@gmail.com">Email Me</a>
+                <a href="https://linkedin.com/in/ankiitgoel">LinkedIn Profile</a>
+            </div>
+            <p style="margin-top: 40px; font-size: 0.8rem; opacity: 0.6;">&copy; 2024 Ankiit Goel. All rights reserved.</p>
+        </div>
+    </footer>
+
+</body>
+</html>
